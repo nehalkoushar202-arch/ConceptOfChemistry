@@ -1,0 +1,2144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concept Of Chemistry (रसायन विज्ञान की अवधारणा) | Kr. Devanshu Sir · Muzaffarpur</title>
+    <meta name="description" content="Premier JEE, NEET-UG & Board Chemistry Coaching in Azad Colony, Maripur, Muzaffarpur by Kr. Devanshu Sir. Rated 4.9★ on Google (254+ Reviews). Open till 10:30 PM.">
+
+    <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Inter & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        hindi: ['Noto Sans Devanagari', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#04060B',
+                            900: '#080D1A',
+                            850: '#0B1120',
+                            800: '#111A2E',
+                        },
+                        emeraldDeep: {
+                            950: '#041615',
+                            900: '#06211F',
+                        },
+                        gold: {
+                            200: '#FBF0C4',
+                            300: '#F5D77F',
+                            400: '#E8C55B',
+                            500: '#D4AF37',
+                            600: '#AA7C11',
+                            700: '#7D590A',
+                        },
+                        ivory: '#F8FAFC'
+                    },
+                    animation: {
+                        'float': 'float 7s ease-in-out infinite',
+                        'float-slow': 'float 11s ease-in-out 2s infinite',
+                        'spin-slow': 'spin 32s linear infinite',
+                        'aurora': 'auroraShift 16s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-14px) rotate(2.5deg)' },
+                        },
+                        auroraShift: {
+                            '0%': { transform: 'translate(0%, 0%) scale(1)' },
+                            '50%': { transform: 'translate(4%, -3%) scale(1.06)' },
+                            '100%': { transform: 'translate(-3%, 4%) scale(0.98)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #04060B;
+            color: #F8FAFC;
+        }
+        /* Imperial Obsidian + Royal Sapphire + Velvety Emerald + Liquid Champagne Gold Backdrop */
+        .luxury-radial {
+            background-color: #04060B;
+            background-image:
+                radial-gradient(circle at 14% 16%, rgba(212, 175, 55, 0.13) 0%, transparent 42%),
+                radial-gradient(circle at 86% 20%, rgba(11, 17, 32, 0.9) 0%, transparent 48%),
+                radial-gradient(circle at 78% 72%, rgba(6, 33, 31, 0.45) 0%, transparent 52%),
+                radial-gradient(circle at 22% 85%, rgba(170, 124, 17, 0.08) 0%, transparent 48%);
+        }
+        .hex-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='68' height='118' viewBox='0 0 68 118' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M34 0l29.44 17v34L34 68 4.56 51V17zM34 118l29.44-17V67L34 50 4.56 67v34z' fill='none' stroke='%23D4AF37' stroke-opacity='0.055' stroke-width='1'/%3E%3C/svg%3E");
+        }
+        /* Glassmorphic Depth & Liquid Gold Foil Shimmer */
+        .glass-panel {
+            background: linear-gradient(145deg, rgba(11, 17, 32, 0.82) 0%, rgba(6, 33, 31, 0.35) 55%, rgba(4, 6, 11, 0.9) 100%);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            box-shadow: 0 12px 38px -12px rgba(0, 0, 0, 0.75);
+        }
+        .glass-panel-hover {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.42s ease;
+        }
+        .glass-panel-hover::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 75%;
+            height: 100%;
+            background: linear-gradient(110deg, transparent 20%, rgba(245, 215, 127, 0.12) 50%, transparent 80%);
+            transform: skewX(-20deg);
+            transition: left 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+        }
+        .glass-panel-hover:hover::before {
+            left: 145%;
+        }
+        .glass-panel-hover:hover {
+            border-color: rgba(245, 215, 127, 0.55);
+            box-shadow: 0 24px 50px -14px rgba(0, 0, 0, 0.85), 0 0 28px rgba(212, 175, 55, 0.14);
+            transform: translateY(-4px);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FBF0C4 0%, #F5D77F 38%, #D4AF37 72%, #AA7C11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-btn {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #F5D77F 0%, #D4AF37 52%, #AA7C11 100%);
+            color: #04060B;
+            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .gold-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 65%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            transition: left 0.6s ease;
+        }
+        .gold-btn:hover::after {
+            left: 140%;
+        }
+        .gold-btn:hover {
+            background: linear-gradient(135deg, #FBF0C4 0%, #E8C55B 52%, #C2911C 100%);
+            box-shadow: 0 12px 32px -6px rgba(212, 175, 55, 0.52);
+            transform: translateY(-2px);
+        }
+
+        /* 1. Cinematic Brand Preloader Curtain */
+        #brand-preloader {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            pointer-events: all;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.55s ease, visibility 0.55s ease;
+        }
+        .preloader-half {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 50%;
+            background: linear-gradient(180deg, #04060B 0%, #0B1120 100%);
+            transition: transform 0.85s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+        .preloader-top {
+            top: 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+        }
+        .preloader-bottom {
+            bottom: 0;
+            border-top: 1px solid rgba(212, 175, 55, 0.35);
+        }
+        #brand-preloader.curtain-open .preloader-top {
+            transform: translateY(-102%);
+        }
+        #brand-preloader.curtain-open .preloader-bottom {
+            transform: translateY(102%);
+        }
+        #brand-preloader.curtain-open .preloader-emblem {
+            opacity: 0;
+            transform: scale(0.88);
+        }
+        .svg-draw-path {
+            stroke-dasharray: 340;
+            stroke-dashoffset: 340;
+            animation: drawGoldenStroke 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes drawGoldenStroke {
+            to { stroke-dashoffset: 0; }
+        }
+
+        /* 2. Page Transition Luxury Curtain Veil */
+        #page-transition-curtain {
+            position: fixed;
+            inset: 0;
+            z-index: 70;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at center, #0B1120 0%, #04060B 100%);
+            border-top: 2px solid #D4AF37;
+            border-bottom: 2px solid #D4AF37;
+            transform: scaleY(0);
+            transform-origin: bottom;
+            transition: transform 0.36s cubic-bezier(0.77, 0, 0.175, 1);
+        }
+        #page-transition-curtain.veil-enter {
+            transform: scaleY(1);
+            transform-origin: bottom;
+        }
+        #page-transition-curtain.veil-exit {
+            transform: scaleY(0);
+            transform-origin: top;
+        }
+
+        /* 3. Page View & Staggered Entrance Animations */
+        .page-view {
+            display: none;
+        }
+        .page-view.active {
+            display: block;
+            animation: pageRevealSpring 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes pageRevealSpring {
+            0% {
+                opacity: 0;
+                transform: translateY(20px) scale(0.992);
+                filter: blur(4px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                filter: blur(0);
+            }
+        }
+        /* Scroll-Triggered Stagger Reveal */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(24px) scale(0.98);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* 4. 3D Scale-and-Blur Bloom Modal Animation */
+        .modal-backdrop {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.35s ease, visibility 0.35s ease;
+        }
+        .modal-backdrop.open {
+            opacity: 1;
+            visibility: visible;
+        }
+        .modal-bloom-card {
+            opacity: 0;
+            transform: perspective(1000px) rotateX(6deg) scale(0.88) translateY(24px);
+            filter: blur(8px);
+            transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .modal-backdrop.open .modal-bloom-card {
+            opacity: 1;
+            transform: perspective(1000px) rotateX(0deg) scale(1) translateY(0);
+            filter: blur(0);
+        }
+
+        /* 5. Smooth FAQ & Pillar Accordion Transition */
+        .accordion-body {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .accordion-item.open .accordion-body {
+            grid-template-rows: 1fr;
+        }
+        .accordion-inner {
+            overflow: hidden;
+        }
+        .accordion-icon {
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .accordion-item.open .accordion-icon {
+            transform: rotate(45deg);
+        }
+
+        /* 6. Floating Royal Concierge Drawer Bloom */
+        #concierge-card {
+            opacity: 0;
+            transform: scale(0.82) translateY(18px);
+            transform-origin: bottom right;
+            pointer-events: none;
+            filter: blur(6px);
+            transition: all 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        #concierge-card.open {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            pointer-events: auto;
+            filter: blur(0);
+        }
+
+        /* Nav Link Active Indicator */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #AA7C11, #F5D77F, #D4AF37);
+            transition: all 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: translateX(-50%);
+            border-radius: 999px;
+        }
+        .nav-link.active {
+            color: #F5D77F;
+        }
+        .nav-link.active::after,
+        .nav-link:hover::after {
+            width: 85%;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #04060B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #162038;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="luxury-radial hex-pattern min-h-screen flex flex-col font-sans antialiased selection:bg-gold-500 selection:text-obsidian-950 overflow-x-hidden">
+
+    <!-- AMBIENT FLOATING GOLDEN AURORA & ORBITAL PARTICLES -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute -top-32 -left-24 w-[480px] h-[480px] rounded-full bg-gold-500/[0.06] blur-[120px] animate-aurora"></div>
+        <div class="absolute top-1/3 -right-32 w-[520px] h-[520px] rounded-full bg-emeraldDeep-900/50 blur-[130px] animate-aurora" style="animation-delay: -5s;"></div>
+        <div class="absolute -bottom-32 left-1/4 w-[460px] h-[460px] rounded-full bg-gold-600/[0.06] blur-[110px] animate-aurora" style="animation-delay: -9s;"></div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CINEMATIC BRAND PRELOADER (Split Curtain + Golden Benzene SVG Draw)   -->
+    <!-- ===================================================================== -->
+    <div id="brand-preloader" aria-hidden="true">
+        <div class="preloader-half preloader-top"></div>
+        <div class="preloader-half preloader-bottom"></div>
+        <div class="preloader-emblem relative z-10 flex flex-col items-center text-center px-6 transition-all duration-500">
+            <svg class="w-24 h-24 sm:w-28 sm:h-28 drop-shadow-[0_0_24px_rgba(212,175,55,0.45)]" viewBox="0 0 100 100" fill="none">
+                <polygon class="svg-draw-path" points="50,4 90,27 90,73 50,96 10,73 10,27" stroke="#F5D77F" stroke-width="3" stroke-linejoin="round"/>
+                <circle class="svg-draw-path" cx="50" cy="50" r="27" stroke="#D4AF37" stroke-width="1.4" stroke-dasharray="4 3"/>
+                <path class="svg-draw-path" d="M43 24H57M46 24V38L33 65C31.5 68 33.7 71.5 37 71.5H63C66.3 71.5 68.5 68 67 65L54 38V24" stroke="#FBF0C4" stroke-width="2.5" stroke-linecap="round"/>
+                <text x="50" y="52" text-anchor="middle" fill="#F8FAFC" font-family="Playfair Display, serif" font-weight="800" font-size="14">CoC</text>
+            </svg>
+            <span class="font-serif text-xl sm:text-2xl font-bold gold-gradient-text mt-4 tracking-wide">Concept Of Chemistry</span>
+            <span class="font-hindi text-xs text-gold-300/80 mt-1">रसायन विज्ञान की अवधारणा · Muzaffarpur</span>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- LUXURY PAGE TRANSITION CURTAIN VEIL                                   -->
+    <!-- ===================================================================== -->
+    <div id="page-transition-curtain" aria-hidden="true">
+        <div class="flex flex-col items-center gap-3">
+            <svg class="w-16 h-16 animate-spin-slow drop-shadow-[0_0_18px_rgba(212,175,55,0.5)]" viewBox="0 0 100 100" fill="none">
+                <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" stroke="#F5D77F" stroke-width="3"/>
+                <circle cx="50" cy="50" r="24" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <text x="50" y="55" text-anchor="middle" fill="#F8FAFC" font-family="Playfair Display, serif" font-weight="800" font-size="15">CoC</text>
+            </svg>
+            <span id="curtain-page-label" class="font-serif text-sm uppercase tracking-[0.25em] text-gold-300">Loading</span>
+        </div>
+    </div>
+
+    <!-- TOP LUXURY STATUS RIBBON -->
+    <div class="relative z-40 bg-obsidian-950/95 border-b border-gold-500/20 text-xs py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4">
+                <span class="inline-flex items-center gap-2 text-gold-300 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                    Admissions Open: JEE (Main & Adv) · NEET-UG · Class 11th & 12th Boards
+                </span>
+                <span class="hidden lg:inline-flex items-center gap-1.5 text-slate-400">
+                    <svg class="w-3.5 h-3.5 text-gold-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    Azad Colony, Maripur, Muzaffarpur, Bihar 842001
+                </span>
+            </div>
+            <div class="flex items-center gap-4 ml-auto">
+                <span class="hidden sm:inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    Open Daily · Closes 10:30 PM
+                </span>
+                <a href="tel:+916205064523" class="inline-flex items-center gap-1.5 font-semibold text-ivory hover:text-gold-300 transition">
+                    <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    062050 64523
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY MULTI-PAGE NAVIGATION HEADER -->
+    <header class="sticky top-0 z-40 bg-obsidian-950/90 backdrop-blur-xl border-b border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Custom SVG Crest Logo + Brand Title -->
+                <button onclick="navigateTo('home')" class="flex items-center gap-3.5 text-left group cursor-pointer focus:outline-none">
+                    <div class="relative w-12 h-12 sm:w-14 sm:h-14 flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-105">
+                        <svg class="w-full h-full drop-shadow-[0_0_14px_rgba(212,175,55,0.4)]" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="goldCrestGrad" x1="10" y1="5" x2="90" y2="95" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FBF0C4"/>
+                                    <stop offset="45%" stop-color="#F5D77F"/>
+                                    <stop offset="80%" stop-color="#D4AF37"/>
+                                    <stop offset="100%" stop-color="#AA7C11"/>
+                                </linearGradient>
+                                <linearGradient id="flaskLiquid" x1="35" y1="55" x2="65" y2="76" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.4"/>
+                                    <stop offset="100%" stop-color="#F5D77F" stop-opacity="0.8"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="#080D1A" stroke="url(#goldCrestGrad)" stroke-width="3.2" stroke-linejoin="round"/>
+                            <polygon points="50,12 83,31 83,69 50,88 17,69 17,31" stroke="url(#goldCrestGrad)" stroke-width="1.2" stroke-opacity="0.55"/>
+                            <circle cx="50" cy="50" r="27" stroke="#F5D77F" stroke-width="1" stroke-dasharray="4 3" stroke-opacity="0.65"/>
+                            <circle cx="50" cy="4" r="3" fill="#FBF0C4"/>
+                            <circle cx="90" cy="27" r="3" fill="#FBF0C4"/>
+                            <circle cx="90" cy="73" r="3" fill="#FBF0C4"/>
+                            <circle cx="50" cy="96" r="3" fill="#FBF0C4"/>
+                            <circle cx="10" cy="73" r="3" fill="#FBF0C4"/>
+                            <circle cx="10" cy="27" r="3" fill="#FBF0C4"/>
+                            <path d="M43 24H57M46 24V38L33 65C31.5 68 33.7 71.5 37 71.5H63C66.3 71.5 68.5 68 67 65L54 38V24" stroke="url(#goldCrestGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M38.5 55.5H61.5L65.8 64.5C66.6 66.2 65.4 68.2 63.5 68.2H36.5C34.6 68.2 33.4 66.2 34.2 64.5L38.5 55.5Z" fill="url(#flaskLiquid)"/>
+                            <text x="50" y="51" text-anchor="middle" fill="#F8FAFC" font-family="Playfair Display, serif" font-weight="800" font-size="13" letter-spacing="0.5">CoC</text>
+                            <circle cx="46" cy="61" r="1.6" fill="#FBF0C4"/>
+                            <circle cx="53" cy="63" r="2" fill="#FBF0C4"/>
+                            <circle cx="50" cy="57" r="1.2" fill="#FBF0C4"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-serif font-bold text-lg sm:text-xl tracking-tight text-ivory group-hover:text-gold-300 transition">Concept Of Chemistry</span>
+                        </div>
+                        <p class="font-hindi text-[11px] sm:text-xs text-gold-300/90 font-medium tracking-wide">रसायन विज्ञान की अवधारणा · Kr. Devanshu Sir</p>
+                    </div>
+                </button>
+
+                <!-- Desktop Multi-Page Navigation -->
+                <nav class="hidden xl:flex items-center gap-7" aria-label="Primary Navigation">
+                    <button onclick="navigateTo('home')" data-nav="home" class="nav-link active text-sm font-semibold text-slate-200 hover:text-gold-300 transition cursor-pointer">Home</button>
+                    <button onclick="navigateTo('about')" data-nav="about" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-300 transition cursor-pointer">About & Faculty</button>
+                    <button onclick="navigateTo('courses')" data-nav="courses" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-300 transition cursor-pointer">Courses & Batches</button>
+                    <button onclick="navigateTo('results')" data-nav="results" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-300 transition cursor-pointer">Results & Reviews</button>
+                    <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-300 transition cursor-pointer">Gallery & Lab</button>
+                    <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-sm font-semibold text-slate-200 hover:text-gold-300 transition cursor-pointer">Contact & Demo</button>
+                </nav>
+
+                <!-- Desktop Action CTA -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="navigateTo('contact')" class="gold-btn px-5 py-2.5 rounded-xl font-display font-bold text-xs sm:text-sm tracking-wide shadow-lg cursor-pointer flex items-center gap-2">
+                        <span>Book Free Demo</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </button>
+                </div>
+
+                <!-- Mobile Drawer Toggle Button -->
+                <button id="mobile-drawer-btn" aria-label="Open Navigation Menu" class="xl:hidden p-2.5 rounded-xl border border-gold-500/35 text-gold-300 hover:bg-gold-500/10 transition cursor-pointer">
+                    <svg id="drawer-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    <svg id="drawer-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer with Staggered Links -->
+        <div id="mobile-drawer" class="hidden xl:hidden bg-obsidian-900/98 backdrop-blur-2xl border-b border-gold-500/25 px-4 pt-3 pb-6 space-y-1.5 shadow-2xl">
+            <button onclick="navigateTo('home')" data-nav="home" class="mobile-nav-item w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-gold-300 bg-gold-500/10 transition-all">01. Home</button>
+            <button onclick="navigateTo('about')" data-nav="about" class="mobile-nav-item w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 transition-all">02. About & Faculty (Kr. Devanshu Sir)</button>
+            <button onclick="navigateTo('courses')" data-nav="courses" class="mobile-nav-item w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 transition-all">03. Courses & Batches (JEE / NEET / Boards)</button>
+            <button onclick="navigateTo('results')" data-nav="results" class="mobile-nav-item w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 transition-all">04. Results & 4.9★ Google Reviews</button>
+            <button onclick="navigateTo('gallery')" data-nav="gallery" class="mobile-nav-item w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 transition-all">05. Gallery & Chemistry Lab</button>
+            <button onclick="navigateTo('contact')" data-nav="contact" class="mobile-nav-item w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 transition-all">06. Contact & Free Demo Booking</button>
+            <div class="pt-3 grid grid-cols-2 gap-2.5 px-1">
+                <button onclick="navigateTo('contact')" class="gold-btn py-3 rounded-xl font-bold text-xs text-center shadow-md">Book Free Demo</button>
+                <a href="tel:+916205064523" class="py-3 rounded-xl border border-gold-500/40 text-gold-300 font-bold text-xs text-center hover:bg-gold-500/10">Call 062050 64523</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN MULTI-PAGE ROUTER CONTAINER -->
+    <main id="app-main" class="relative z-10 flex-grow">
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 1: HOME                                                          -->
+        <!-- ===================================================================== -->
+        <section id="page-home" class="page-view active">
+            <!-- Hero Section -->
+            <div class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-28">
+                <!-- Background Watermark Crest -->
+                <div class="absolute -right-24 top-8 opacity-[0.05] pointer-events-none select-none hidden lg:block">
+                    <svg class="w-[540px] h-[540px] animate-spin-slow" viewBox="0 0 100 100" fill="none">
+                        <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" stroke="#D4AF37" stroke-width="1.5"/>
+                        <circle cx="50" cy="50" r="32" stroke="#F5D77F" stroke-width="1" stroke-dasharray="3 3"/>
+                    </svg>
+                </div>
+
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    <div class="grid lg:grid-cols-12 gap-12 items-center">
+                        
+                        <!-- Left Hero Copy -->
+                        <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal-item is-visible">
+                            <!-- 4.9 Google Rating Badge -->
+                            <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full glass-panel shadow-lg">
+                                <span class="flex items-center text-gold-300 text-sm tracking-wider">★★★★★</span>
+                                <span class="text-ivory font-bold text-sm">4.9 / 5</span>
+                                <span class="h-3.5 w-px bg-gold-500/30"></span>
+                                <button onclick="navigateTo('results')" class="text-xs sm:text-sm text-gold-300 hover:underline font-medium cursor-pointer">
+                                    254+ Verified Google Reviews →
+                                </button>
+                            </div>
+
+                            <div class="space-y-3">
+                                <p class="font-hindi text-gold-300 font-semibold text-base sm:text-lg">
+                                    रसायन विज्ञान की अवधारणा · Azad Colony, Maripur, Muzaffarpur
+                                </p>
+                                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.12] text-ivory">
+                                    Where Chemistry Becomes <span class="gold-gradient-text italic">Pure Logic</span>, Not Rote Memory.
+                                </h1>
+                            </div>
+
+                            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                                Guided personally by <strong class="text-gold-300 font-semibold">Kr. Devanshu Sir</strong>, Concept Of Chemistry transforms aspiring minds in Muzaffarpur into top performers in <strong class="text-ivory">JEE (Main & Advanced)</strong>, <strong class="text-ivory">NEET-UG</strong>, and <strong class="text-ivory">Class 11th & 12th Boards</strong>.
+                            </p>
+
+                            <!-- Primary & Secondary CTAs -->
+                            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                                <button onclick="navigateTo('contact')" class="gold-btn w-full sm:w-auto px-8 py-4 rounded-2xl font-display font-extrabold text-sm sm:text-base shadow-xl cursor-pointer flex items-center justify-center gap-2.5">
+                                    <span>Book 3-Day Free Demo</span>
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                                </button>
+                                <button onclick="navigateTo('courses')" class="w-full sm:w-auto px-7 py-4 rounded-2xl glass-panel hover:bg-white/5 text-ivory font-display font-bold text-sm sm:text-base border border-gold-500/40 transition cursor-pointer">
+                                    Explore 2026–27 Batches
+                                </button>
+                            </div>
+
+                            <!-- Key Metrics Strip with Animated Counters -->
+                            <div class="grid grid-cols-3 gap-4 pt-7 border-t border-gold-500/20 max-w-xl mx-auto lg:mx-0">
+                                <div>
+                                    <div class="font-serif text-2xl sm:text-3xl font-bold gold-gradient-text"><span class="stat-counter" data-target="99.7" data-decimals="1">99.7</span>%ile</div>
+                                    <div class="text-xs text-slate-400 mt-1">Highest JEE Chemistry</div>
+                                </div>
+                                <div>
+                                    <div class="font-serif text-2xl sm:text-3xl font-bold text-ivory"><span class="stat-counter" data-target="4.9" data-decimals="1">4.9</span> ★</div>
+                                    <div class="text-xs text-slate-400 mt-1"><span class="stat-counter" data-target="254" data-decimals="0">254</span>+ Student Reviews</div>
+                                </div>
+                                <div>
+                                    <div class="font-serif text-2xl sm:text-3xl font-bold gold-gradient-text">10:30 PM</div>
+                                    <div class="text-xs text-slate-400 mt-1">Extended Doubt Support</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Hero Visual Composition: Laboratory Photography + Floating Chemical Overlay -->
+                        <div class="lg:col-span-5 reveal-item is-visible">
+                            <div class="relative">
+                                <!-- Main Framed High-Res Lab Visual -->
+                                <div class="relative rounded-3xl overflow-hidden border border-gold-500/40 shadow-2xl bg-obsidian-850 aspect-[4/4.3]">
+                                    <img 
+                                        src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=85" 
+                                        alt="Concept Of Chemistry Laboratory and Molecular Research" 
+                                        onerror="this.onerror=null;this.src='https://placehold.co/800x860/0B1120/D4AF37?text=Concept+Of+Chemistry+Lab';"
+                                        class="w-full h-full object-cover object-center opacity-85 hover:scale-105 transition-transform duration-700"
+                                    >
+                                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-obsidian-950/35 to-transparent"></div>
+                                    
+                                    <!-- Mentor Spotlight Card Overlaid at Bottom -->
+                                    <div class="absolute bottom-4 left-4 right-4 glass-panel rounded-2xl p-5">
+                                        <div class="flex items-center justify-between gap-3">
+                                            <div class="flex items-center gap-3.5">
+                                                <div class="w-12 h-12 rounded-xl gold-btn flex items-center justify-center font-serif font-extrabold text-lg shrink-0 shadow-md">
+                                                    KD
+                                                </div>
+                                                <div>
+                                                    <span class="text-[11px] uppercase tracking-widest text-gold-300 font-bold block">Chief Mentor & Founder</span>
+                                                    <h3 class="font-serif text-lg font-bold text-ivory">Kr. Devanshu Sir</h3>
+                                                    <p class="text-xs text-slate-300">Conceptual Chemistry Specialist · Muzaffarpur</p>
+                                                </div>
+                                            </div>
+                                            <button onclick="navigateTo('about')" class="p-2.5 rounded-xl bg-gold-500/20 hover:bg-gold-500/35 text-gold-300 transition cursor-pointer" title="View Mentor Profile">
+                                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Floating Benzene Reaction Diagram Badge -->
+                                <div class="hidden sm:flex items-center gap-3 glass-panel px-4 py-3 rounded-2xl shadow-xl absolute -top-5 -left-6 animate-float">
+                                    <svg class="w-9 h-9 text-gold-300" viewBox="0 0 48 48" fill="none">
+                                        <polygon points="24,4 42,14 42,34 24,44 6,34 6,14" stroke="currentColor" stroke-width="2.2"/>
+                                        <circle cx="24" cy="24" r="9" stroke="#FBF0C4" stroke-width="1.5" stroke-dasharray="3 2"/>
+                                    </svg>
+                                    <div>
+                                        <span class="text-xs font-bold text-ivory block">Mechanism-First</span>
+                                        <span class="text-[11px] text-gold-300">Zero Cramming Pedagogy</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Institute Highlights & Quick Navigation Cards -->
+            <div class="py-16 bg-obsidian-900/75 border-y border-gold-500/15">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-12 reveal-item">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-300">The Gold Standard in Muzaffarpur</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-2">Why Top Rankers Choose Concept Of Chemistry</h2>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="glass-panel glass-panel-hover rounded-3xl p-6 reveal-item">
+                            <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-ivory mb-2">Boon for JEE & NEET</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">Turn Chemistry into your highest-scoring subject with crystal-clear concepts and speed-building problem drills.</p>
+                        </div>
+
+                        <div class="glass-panel glass-panel-hover rounded-3xl p-6 reveal-item" style="transition-delay: 80ms;">
+                            <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-ivory mb-2">Logical Mechanisms</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">Every reaction pathway, reagent role, and physical derivation is explained logically—never forced by rote memory.</p>
+                        </div>
+
+                        <div class="glass-panel glass-panel-hover rounded-3xl p-6 reveal-item" style="transition-delay: 160ms;">
+                            <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-ivory mb-2">Open Till 10:30 PM</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">Flexible morning and evening batches plus dedicated late-evening doubt counters at Azad Colony, Maripur.</p>
+                        </div>
+
+                        <div class="glass-panel glass-panel-hover rounded-3xl p-6 reveal-item" style="transition-delay: 240ms;">
+                            <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center mb-5">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-ivory mb-2">Proven 99.7%ile Track</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">Consistent selections in IITs, NITs, AIIMS, and Government Medical Colleges along with 95+ Board scores.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Top Ranker & Campus Preview Banner -->
+            <div class="py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="glass-panel rounded-3xl overflow-hidden grid lg:grid-cols-12 items-center reveal-item">
+                        <div class="lg:col-span-5 h-64 lg:h-full relative">
+                            <img 
+                                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85" 
+                                alt="Students studying Chemistry at Concept Of Chemistry Muzaffarpur"
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x600/0B1120/D4AF37?text=CoC+Scholars';"
+                                class="w-full h-full object-cover"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent to-obsidian-850/90 hidden lg:block"></div>
+                        </div>
+                        <div class="lg:col-span-7 p-8 sm:p-10 space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/35 text-gold-300 text-xs font-bold uppercase tracking-wider">
+                                Spotlight Achievement · JEE Main 2025
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">
+                                "From Superficial Board Study to <span class="gold-gradient-text">99.7 Percentile</span> in JEE Main Chemistry"
+                            </h3>
+                            <p class="text-slate-300 text-sm sm:text-base italic leading-relaxed">
+                                "Outstanding institute for chemistry for competitive exams. I joined Concept of Chemistry after Class 12th. Devanshu Sir's conceptual clarity transformed my approach completely."
+                            </p>
+                            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                                <div>
+                                    <span class="font-bold text-ivory block">Shirsh Mani</span>
+                                    <span class="text-xs text-gold-300">99.7 %ile in Chemistry (JEE Main 2025) · Verified Google Review</span>
+                                </div>
+                                <div class="flex gap-3">
+                                    <button onclick="navigateTo('results')" class="px-5 py-2.5 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-xs font-bold transition cursor-pointer">
+                                        Read All 254 Reviews
+                                    </button>
+                                    <button onclick="navigateTo('contact')" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer">
+                                        Start Your Journey →
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 2: ABOUT & FACULTY                                               -->
+        <!-- ===================================================================== -->
+        <section id="page-about" class="page-view py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+                
+                <!-- Page Title Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-3 reveal-item">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-300">About The Institute & Chief Mentor</span>
+                    <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        The Philosophy of <span class="gold-gradient-text">Kr. Devanshu Sir</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg">
+                        Building Muzaffarpur's most trusted Chemistry learning ecosystem at Azad Colony, Maripur.
+                    </p>
+                </div>
+
+                <!-- Mentor Profile Split Showcase -->
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-5 reveal-item">
+                        <div class="glass-panel rounded-3xl p-4 sm:p-5 relative">
+                            <div class="rounded-2xl overflow-hidden aspect-[4/4.5] relative bg-obsidian-800">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=85" 
+                                    alt="Interactive Chemistry Lecture and Mentorship at CoC"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/800x900/0B1120/D4AF37?text=Kr.+Devanshu+Sir';"
+                                    class="w-full h-full object-cover"
+                                >
+                                <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-5 left-5 right-5">
+                                    <span class="px-3 py-1 rounded-lg gold-btn text-xs font-extrabold uppercase tracking-wider">Founder & Lead Educator</span>
+                                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ivory mt-2">Kr. Devanshu Sir</h2>
+                                    <p class="text-gold-300 text-sm">Mentor to Thousands of JEE, NEET & Board Achievers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6 reveal-item">
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">
+                            "CoC is not just a coaching institute—it is a benchmark for conceptual excellence."
+                        </h2>
+                        <p class="text-slate-300 leading-relaxed">
+                            Founded in Muzaffarpur with a clear vision, <strong class="text-ivory">Concept Of Chemistry (रसायन विज्ञान की अवधारणा)</strong> bridges the gap between school-level board preparation and high-stakes national competitive examinations like <strong class="text-gold-300">JEE Main, JEE Advanced, and NEET-UG</strong>.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            Students across Bihar often struggle with Chemistry because it is taught as a list of isolated facts and exceptions. <strong class="text-ivory">Kr. Devanshu Sir</strong> replaces rote memorization with deep first-principles reasoning—allowing students to predict reaction products, derive physical relationships, and decode NCERT line-by-line with effortless confidence.
+                        </p>
+
+                        <blockquote class="glass-panel rounded-2xl p-6 border-l-4 border-gold-400 italic text-slate-200 text-sm sm:text-base">
+                            "When a student understands why electrons move from a nucleophile to an electrophile, Organic Chemistry stops being a nightmare and becomes their highest-scoring weapon."
+                            <footer class="not-italic font-bold text-gold-300 text-xs mt-2 uppercase tracking-wider">— Kr. Devanshu Sir</footer>
+                        </blockquote>
+
+                        <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                            <div class="glass-panel rounded-2xl p-4 text-center">
+                                <div class="font-serif text-2xl font-bold text-gold-300">254+</div>
+                                <div class="text-xs text-slate-400 mt-1">4.9★ Google Reviews</div>
+                            </div>
+                            <div class="glass-panel rounded-2xl p-4 text-center">
+                                <div class="font-serif text-2xl font-bold text-ivory">1-on-1</div>
+                                <div class="text-xs text-slate-400 mt-1">Approachable Mentorship</div>
+                            </div>
+                            <div class="glass-panel rounded-2xl p-4 text-center">
+                                <div class="font-serif text-2xl font-bold text-gold-300">Bilingual</div>
+                                <div class="text-xs text-slate-400 mt-1">English & Hindi Clarity</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Expanding Pillar Cards (Accordion Style) -->
+                <div class="space-y-8 pt-6">
+                    <div class="text-center max-w-2xl mx-auto reveal-item">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Pedagogical Architecture</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory mt-2">Three Pillars of Complete Chemistry Mastery</h3>
+                        <p class="text-xs text-slate-400 mt-1">Click any pillar to expand its teaching roadmap</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="accordion-item open glass-panel glass-panel-hover rounded-3xl p-7 cursor-pointer reveal-item" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 text-xs font-bold">Pillar 01</span>
+                                <span class="accordion-icon w-7 h-7 rounded-full border border-gold-500/40 text-gold-300 flex items-center justify-center font-bold text-sm">+</span>
+                            </div>
+                            <h4 class="font-serif text-xl font-bold text-ivory">Physical Chemistry</h4>
+                            <p class="font-mono text-xs text-gold-300/80 mt-1">ΔG = ΔH - TΔS · Nernst & Kinetics</p>
+                            <div class="accordion-body mt-3">
+                                <div class="accordion-inner">
+                                    <p class="text-sm text-slate-300 leading-relaxed pt-2 border-t border-gold-500/15">
+                                        Intuitive graphical visualization of Thermodynamics, Ionic & Chemical Equilibrium, Electrochemistry, and Kinetics paired with calculation-saving numerical techniques.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item open glass-panel glass-panel-hover rounded-3xl p-7 cursor-pointer reveal-item" style="transition-delay: 100ms;" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 text-xs font-bold">Pillar 02</span>
+                                <span class="accordion-icon w-7 h-7 rounded-full border border-gold-500/40 text-gold-300 flex items-center justify-center font-bold text-sm">+</span>
+                            </div>
+                            <h4 class="font-serif text-xl font-bold text-ivory">Organic Chemistry</h4>
+                            <p class="font-mono text-xs text-gold-300/80 mt-1">GOC · Stereochemistry · Mechanisms</p>
+                            <div class="accordion-body mt-3">
+                                <div class="accordion-inner">
+                                    <p class="text-sm text-slate-300 leading-relaxed pt-2 border-t border-gold-500/15">
+                                        Rock-solid foundation in Electronic Effects, Isomerism, and Reaction Mechanisms (SN1/SN2/E1/E2, Aldol, Cannizzaro) so you solve multi-step roadmaps without blind cramming.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item open glass-panel glass-panel-hover rounded-3xl p-7 cursor-pointer reveal-item" style="transition-delay: 200ms;" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 text-xs font-bold">Pillar 03</span>
+                                <span class="accordion-icon w-7 h-7 rounded-full border border-gold-500/40 text-gold-300 flex items-center justify-center font-bold text-sm">+</span>
+                            </div>
+                            <h4 class="font-serif text-xl font-bold text-ivory">Inorganic Chemistry</h4>
+                            <p class="font-mono text-xs text-gold-300/80 mt-1">VSEPR · CFT · NCERT Line-by-Line</p>
+                            <div class="accordion-body mt-3">
+                                <div class="accordion-inner">
+                                    <p class="text-sm text-slate-300 leading-relaxed pt-2 border-t border-gold-500/15">
+                                        Deep Chemical Bonding, MOT, and Coordination Compound logic combined with word-for-word NCERT decoding for 100% NEET and JEE Main accuracy.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Classroom Environment Preview -->
+                <div class="glass-panel rounded-3xl p-8 grid md:grid-cols-2 gap-8 items-center reveal-item">
+                    <div class="space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Maripur Academic Campus</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">Disciplined, Doubt-Free Learning Environment</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Located conveniently in Azad Colony, Maripur, our campus stays open until <strong class="text-gold-300">10:30 PM</strong> so dedicated students can revise notes, solve DPPs, and clear individual doubts directly with Kr. Devanshu Sir.
+                        </p>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <button onclick="navigateTo('gallery')" class="px-5 py-2.5 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/10 text-xs font-bold transition cursor-pointer">
+                                Tour Classroom & Lab →
+                            </button>
+                            <button onclick="navigateTo('contact')" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer">
+                                Book Free Demo Session
+                            </button>
+                        </div>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden h-64 border border-gold-500/30">
+                        <img 
+                            src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=85" 
+                            alt="Concept Of Chemistry Classroom"
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x500/0B1120/D4AF37?text=Smart+Classroom';"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 3: COURSES & BATCHES                                             -->
+        <!-- ===================================================================== -->
+        <section id="page-courses" class="page-view py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+                
+                <!-- Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-3 reveal-item">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Academic Programs · Session 2026–27</span>
+                    <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        Courses & Batches at <span class="gold-gradient-text">CoC</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg">
+                        Structured programs with flexible morning & evening timings (open till 10:30 PM) tailored for IIT-JEE, NEET-UG, and Board Exams.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Buttons -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 reveal-item" role="tablist">
+                    <button onclick="filterBatches('all')" data-batch-filter="all" class="batch-tab active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold gold-btn shadow-md cursor-pointer">
+                        All Programs (4)
+                    </button>
+                    <button onclick="filterBatches('jee')" data-batch-filter="jee" class="batch-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-gold-300 cursor-pointer">
+                        JEE (Main & Advanced)
+                    </button>
+                    <button onclick="filterBatches('neet')" data-batch-filter="neet" class="batch-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-gold-300 cursor-pointer">
+                        NEET-UG Medical
+                    </button>
+                    <button onclick="filterBatches('boards')" data-batch-filter="boards" class="batch-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-gold-300 cursor-pointer">
+                        Class 11th & 12th Boards
+                    </button>
+                    <button onclick="filterBatches('dropper')" data-batch-filter="dropper" class="batch-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-gold-300 cursor-pointer">
+                        Dropper / Target Batch
+                    </button>
+                </div>
+
+                <!-- Batches Grid -->
+                <div class="grid md:grid-cols-2 gap-7">
+                    
+                    <!-- Batch 1: JEE Main & Advanced -->
+                    <div data-batch-cat="jee" class="batch-card glass-panel glass-panel-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 text-xs font-bold uppercase tracking-wider border border-gold-500/35">Engineering · IIT-JEE</span>
+                                <span class="text-xs font-medium text-slate-300 bg-white/5 px-3 py-1 rounded-lg">2-Year & 1-Year Batches</span>
+                            </div>
+                            <h2 class="font-serif text-2xl font-bold text-ivory">JEE (Main & Advanced) Mastery Program</h2>
+                            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                                Comprehensive preparation engineered to push students past the 99+ percentile mark in JEE Main and conquer multi-concept JEE Advanced problems.
+                            </p>
+
+                            <div class="mt-6 pt-5 border-t border-gold-500/15 space-y-3 text-sm">
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Syllabus Coverage:</strong> Complete Class 11 & 12 Physical, Organic & Inorganic Chemistry.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Test Series:</strong> Bi-weekly CBT pattern tests, Archive PYQ marathons & error logs.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Batch Timings:</strong> Morning (7:00 AM – 9:00 AM) | Evening (4:30 PM – 6:30 PM)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-7 pt-5 border-t border-gold-500/15 flex flex-wrap items-center justify-between gap-3">
+                            <button onclick="openSyllabusModal('jee')" class="px-4 py-2.5 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/15 text-xs font-bold transition cursor-pointer">
+                                Explore Syllabus & Modules
+                            </button>
+                            <button onclick="enrollInCourse('JEE (Main & Advanced) Mastery Program')" class="gold-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer">
+                                Book Free Demo →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Batch 2: NEET-UG Medical -->
+                    <div data-batch-cat="neet" class="batch-card glass-panel glass-panel-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider border border-emerald-500/35">Medical · NEET-UG</span>
+                                <span class="text-xs font-medium text-slate-300 bg-white/5 px-3 py-1 rounded-lg">170+ / 180 Score Focus</span>
+                            </div>
+                            <h2 class="font-serif text-2xl font-bold text-ivory">NEET-UG Medical Chemistry Excellence</h2>
+                            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                                High-precision training focused on line-by-line NCERT decoding, assertion-reason mastery, and rapid calculation tricks for medical aspirants.
+                            </p>
+
+                            <div class="mt-6 pt-5 border-t border-gold-500/15 space-y-3 text-sm">
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Syllabus Coverage:</strong> NCERT Exemplar, NCERT Back Exercises & NEET High-Yield Modules.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Test Series:</strong> Weekly OMR speed tests with negative-marking control drills.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Batch Timings:</strong> Morning (9:15 AM – 11:15 AM) | Evening (6:45 PM – 8:45 PM)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-7 pt-5 border-t border-gold-500/15 flex flex-wrap items-center justify-between gap-3">
+                            <button onclick="openSyllabusModal('neet')" class="px-4 py-2.5 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/15 text-xs font-bold transition cursor-pointer">
+                                Explore Syllabus & Modules
+                            </button>
+                            <button onclick="enrollInCourse('NEET-UG Medical Chemistry Excellence')" class="gold-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer">
+                                Book Free Demo →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Batch 3: Class 11th & 12th Boards -->
+                    <div data-batch-cat="boards" class="batch-card glass-panel glass-panel-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-sky-500/20 text-sky-300 text-xs font-bold uppercase tracking-wider border border-sky-500/35">CBSE & Bihar Board</span>
+                                <span class="text-xs font-medium text-slate-300 bg-white/5 px-3 py-1 rounded-lg">Class 11th & 12th</span>
+                            </div>
+                            <h2 class="font-serif text-2xl font-bold text-ivory">Class 11th & 12th Board + Foundation</h2>
+                            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                                Build rock-solid fundamentals from Day 1 of Class 11 or score 95+ marks in Class 12 Board Examinations alongside competitive readiness.
+                            </p>
+
+                            <div class="mt-6 pt-5 border-t border-gold-500/15 space-y-3 text-sm">
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Syllabus Coverage:</strong> Complete NCERT Theory, Organic Conversions, Named Reactions & Subjective Writing.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Test Series:</strong> Chapter-wise Board subjective & objective tests + Pre-Board mocks.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Batch Timings:</strong> Separate Batches for 11th & 12th (Morning & Afternoon Slots)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-7 pt-5 border-t border-gold-500/15 flex flex-wrap items-center justify-between gap-3">
+                            <button onclick="openSyllabusModal('boards')" class="px-4 py-2.5 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/15 text-xs font-bold transition cursor-pointer">
+                                Explore Syllabus & Modules
+                            </button>
+                            <button onclick="enrollInCourse('Class 11th & 12th Board + Foundation')" class="gold-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer">
+                                Book Free Demo →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Batch 4: Dropper / Repeater Target -->
+                    <div data-batch-cat="dropper" class="batch-card glass-panel glass-panel-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-wider border border-amber-500/35">12th Pass · Target Batch</span>
+                                <span class="text-xs font-medium text-slate-300 bg-white/5 px-3 py-1 rounded-lg">1-Year Intensive</span>
+                            </div>
+                            <h2 class="font-serif text-2xl font-bold text-ivory">Dropper / Repeater Rank-Booster Batch</h2>
+                            <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                                Specially crafted for 12th-passed students aiming to elevate superficial board knowledge into a 99+ percentile JEE/NEET score in one focused year.
+                            </p>
+
+                            <div class="mt-6 pt-5 border-t border-gold-500/15 space-y-3 text-sm">
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Syllabus Coverage:</strong> Fast-paced, zero-gap syllabus completion from basic concepts to advanced level.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Mentorship:</strong> Daily DPP discussion & late-evening doubt counter open till 10:30 PM.</span>
+                                </div>
+                                <div class="flex items-start gap-3 text-slate-200">
+                                    <span class="text-gold-300 font-bold">✦</span>
+                                    <span><strong>Batch Timings:</strong> 11:30 AM – 2:00 PM (Dedicated Doubt Window till 10:30 PM)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-7 pt-5 border-t border-gold-500/15 flex flex-wrap items-center justify-between gap-3">
+                            <button onclick="openSyllabusModal('dropper')" class="px-4 py-2.5 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/15 text-xs font-bold transition cursor-pointer">
+                                Explore Syllabus & Modules
+                            </button>
+                            <button onclick="enrollInCourse('Dropper / Repeater Rank-Booster Batch')" class="gold-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer">
+                                Book Free Demo →
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 4: RESULTS & GOOGLE REVIEWS                                      -->
+        <!-- ===================================================================== -->
+        <section id="page-results" class="page-view py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+                
+                <!-- Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-3 reveal-item">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Hall of Fame & Student Testimonials</span>
+                    <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        Proven Results & <span class="gold-gradient-text">4.9★ Google Reviews</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg">
+                        Rated 4.9 out of 5 across 254+ authentic reviews by JEE, NEET, and Board students in Muzaffarpur.
+                    </p>
+                </div>
+
+                <!-- Hall of Fame Toppers Showcase -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="glass-panel glass-panel-hover rounded-3xl p-7 border-gold-400/55 relative overflow-hidden reveal-item">
+                        <div class="absolute top-0 right-0 px-4 py-1.5 rounded-bl-2xl gold-btn text-xs font-extrabold">
+                            99.7 %ile
+                        </div>
+                        <span class="text-xs uppercase tracking-widest text-gold-300 font-bold">JEE Main 2025 Chemistry</span>
+                        <h3 class="font-serif text-2xl font-bold text-ivory mt-1">Shirsh Mani</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Dropper / Target Batch · CoC Muzaffarpur</p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Joined after Class 12th with superficial board knowledge and achieved a stellar <strong class="text-gold-300">99.7 percentile in Chemistry</strong> under Kr. Devanshu Sir's mentorship.
+                        </p>
+                    </div>
+
+                    <div class="glass-panel glass-panel-hover rounded-3xl p-7 relative overflow-hidden reveal-item" style="transition-delay: 100ms;">
+                        <div class="absolute top-0 right-0 px-4 py-1.5 rounded-bl-2xl bg-emerald-500/20 text-emerald-300 border-b border-l border-emerald-500/35 text-xs font-extrabold">
+                            175 / 180
+                        </div>
+                        <span class="text-xs uppercase tracking-widest text-emerald-400 font-bold">NEET-UG Chemistry</span>
+                        <h3 class="font-serif text-2xl font-bold text-ivory mt-1">NEET Medical Achievers</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Government Medical College Selections</p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            "Studying here makes chemistry a boon in your selection in NEET/JEE." Line-by-line NCERT mastery drives top medical scores every year.
+                        </p>
+                    </div>
+
+                    <div class="glass-panel glass-panel-hover rounded-3xl p-7 relative overflow-hidden reveal-item" style="transition-delay: 200ms;">
+                        <div class="absolute top-0 right-0 px-4 py-1.5 rounded-bl-2xl bg-sky-500/20 text-sky-300 border-b border-l border-sky-500/35 text-xs font-extrabold">
+                            95+ Marks
+                        </div>
+                        <span class="text-xs uppercase tracking-widest text-sky-400 font-bold">Class 12th Boards</span>
+                        <h3 class="font-serif text-2xl font-bold text-ivory mt-1">CBSE & BSEB Toppers</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Muzaffarpur District Distinction Holders</p>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Crystal-clear organic conversions, named reactions, and structured answer presentation ensure distinction scores in Board Exams.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Google Rating Distribution & Topic Mentions Bar -->
+                <div class="glass-panel rounded-3xl p-7 sm:p-9 grid lg:grid-cols-12 gap-8 items-center reveal-item">
+                    <div class="lg:col-span-4 text-center lg:text-left space-y-2 border-b lg:border-b-0 lg:border-r border-gold-500/20 pb-6 lg:pb-0 lg:pr-8">
+                        <div class="font-serif text-6xl font-bold gold-gradient-text">4.9</div>
+                        <div class="text-gold-300 text-2xl tracking-widest">★★★★★</div>
+                        <p class="text-sm text-slate-300 font-medium">Based on <strong class="text-ivory">254 Google Reviews</strong></p>
+                        <p class="text-xs text-slate-400">Concept Of Chemistry · Azad Colony, Maripur</p>
+                    </div>
+
+                    <!-- Rating Distribution Bars -->
+                    <div class="lg:col-span-4 space-y-2.5 text-xs">
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 font-bold text-ivory">5 ★</span>
+                            <div class="flex-1 h-2.5 rounded-full bg-obsidian-950 overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-gold-600 via-gold-500 to-gold-300 rounded-full" style="width: 95%"></div>
+                            </div>
+                            <span class="w-8 text-right text-slate-400">95%</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 font-bold text-ivory">4 ★</span>
+                            <div class="flex-1 h-2.5 rounded-full bg-obsidian-950 overflow-hidden">
+                                <div class="h-full bg-gold-500/75 rounded-full" style="width: 4%"></div>
+                            </div>
+                            <span class="w-8 text-right text-slate-400">4%</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 font-bold text-ivory">3 ★</span>
+                            <div class="flex-1 h-2.5 rounded-full bg-obsidian-950 overflow-hidden">
+                                <div class="h-full bg-gold-500/40 rounded-full" style="width: 1%"></div>
+                            </div>
+                            <span class="w-8 text-right text-slate-400">1%</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 font-bold text-slate-500">2 ★</span>
+                            <div class="flex-1 h-2.5 rounded-full bg-obsidian-950"></div>
+                            <span class="w-8 text-right text-slate-500">0%</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-6 font-bold text-slate-500">1 ★</span>
+                            <div class="flex-1 h-2.5 rounded-full bg-obsidian-950"></div>
+                            <span class="w-8 text-right text-slate-500">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Google Review Topic Chips -->
+                    <div class="lg:col-span-4 space-y-3">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-300 block">Most Mentioned Highlights</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-xl bg-gold-500/15 border border-gold-500/35 text-gold-300 text-xs font-semibold">chemistry coaching (38)</span>
+                            <span class="px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-ivory text-xs font-semibold">chemistry teacher (28)</span>
+                            <span class="px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-ivory text-xs font-semibold">jee preparation (12)</span>
+                            <span class="px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-ivory text-xs font-semibold">board exam preparation (6)</span>
+                            <span class="px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-xs font-semibold">approachable faculty</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Authentic Student Reviews Grid -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Review 1 -->
+                    <div class="glass-panel glass-panel-hover rounded-3xl p-7 flex flex-col justify-between reveal-item">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-gold-300 text-sm">★★★★★</span>
+                                <span class="text-xs text-slate-400">10 months ago</span>
+                            </div>
+                            <p class="text-slate-200 text-sm leading-relaxed">
+                                "Outstanding institute for chemistry for competitive exams. I joined Concept of Chemistry after Class 12th. Until then, I had studied superficially for board exams. From that point to scoring a <strong class="text-gold-300">99.7 percentile in Chemistry in JEE Main 2025</strong>, Devanshu Sir made every concept effortless."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-500/15 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full gold-btn flex items-center justify-center font-bold text-xs">SM</div>
+                            <div>
+                                <h4 class="font-bold text-ivory text-sm">Shirsh Mani</h4>
+                                <p class="text-xs text-gold-300">Verified Google Reviewer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="glass-panel glass-panel-hover rounded-3xl p-7 flex flex-col justify-between reveal-item" style="transition-delay: 100ms;">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-gold-300 text-sm">★★★★★</span>
+                                <span class="text-xs text-slate-400">10 months ago</span>
+                            </div>
+                            <p class="text-slate-200 text-sm leading-relaxed">
+                                "It has been an excellent experience being taught at Concept of Chemistry by Devanshu sir, he explains every part of chemistry in a <strong class="text-gold-300">very logical and conceptual way</strong>. Instead of making us memorize reactions, he helps us understand the real mechanism."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-500/15 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-obsidian-800 border border-gold-500/40 text-gold-300 flex items-center justify-center font-bold text-xs">SM</div>
+                            <div>
+                                <h4 class="font-bold text-ivory text-sm">Satish Mishra</h4>
+                                <p class="text-xs text-slate-400">Local Guide · 6 reviews</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="glass-panel glass-panel-hover rounded-3xl p-7 flex flex-col justify-between reveal-item" style="transition-delay: 200ms;">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-gold-300 text-sm">★★★★★</span>
+                                <span class="text-xs text-slate-400">11 months ago</span>
+                            </div>
+                            <p class="text-slate-200 text-sm leading-relaxed">
+                                "<strong class="text-gold-300">CoC is not just a coaching Institute, it's a brand.</strong> Our mentor Kr. Devanshu sir is the best teacher students can ever wish for. His way of teaching and explanations are so amazing that none can forget the concepts."
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gold-500/15 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-obsidian-800 border border-gold-500/40 text-gold-300 flex items-center justify-center font-bold text-xs">GK</div>
+                            <div>
+                                <h4 class="font-bold text-ivory text-sm">gaurav kumar</h4>
+                                <p class="text-xs text-slate-400">Verified Google Reviewer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 5: GALLERY & CHEMISTRY LAB                                       -->
+        <!-- ===================================================================== -->
+        <section id="page-gallery" class="page-view py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+                
+                <div class="text-center max-w-3xl mx-auto space-y-3 reveal-item">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Campus, Lab & Study Visuals</span>
+                    <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        Inside <span class="gold-gradient-text">Concept Of Chemistry</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg">
+                        Explore our smart classrooms, reaction mechanism boards, practical chemistry lab demonstrations, and study resources. Click any card to open the interactive gallery viewer.
+                    </p>
+                </div>
+
+                <!-- Interactive Gallery Grid -->
+                <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Populated via JS for seamless Next/Prev Lightbox Navigation -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- PAGE 6: CONTACT & DEMO BOOKING                                        -->
+        <!-- ===================================================================== -->
+        <section id="page-contact" class="page-view py-12 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+                
+                <!-- Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-3 reveal-item">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Admissions & Campus Visit</span>
+                    <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ivory">
+                        Book Your <span class="gold-gradient-text">Free Demo Class</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg">
+                        Visit Concept Of Chemistry in Azad Colony, Maripur, Muzaffarpur or reserve your 3-day free trial seat online.
+                    </p>
+                </div>
+
+                <!-- Main Contact & Demo Grid -->
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- Left 5 Cols: Direct Contact Cards & Map -->
+                    <div class="lg:col-span-5 space-y-6 reveal-item">
+                        <div class="glass-panel rounded-3xl p-7 space-y-5">
+                            <h2 class="font-serif text-2xl font-bold text-ivory">Campus Information</h2>
+                            
+                            <div class="space-y-4 text-sm">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center shrink-0">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                    </div>
+                                    <div>
+                                        <span class="text-xs uppercase tracking-wider text-gold-300 font-bold block">Institute Address</span>
+                                        <p class="text-ivory font-medium mt-0.5">Azad Colony, Maripur, Muzaffarpur, Bihar 842001</p>
+                                        <span class="text-xs text-slate-400 font-mono">Google Plus Code: 49C7+V2 Muzaffarpur</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center shrink-0">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                    </div>
+                                    <div>
+                                        <span class="text-xs uppercase tracking-wider text-gold-300 font-bold block">Direct Phone & WhatsApp</span>
+                                        <div class="flex items-center gap-2.5 mt-0.5">
+                                            <a href="tel:+916205064523" class="text-lg font-bold text-ivory hover:text-gold-300 transition">062050 64523</a>
+                                            <button onclick="copyPhoneNumber()" class="px-2.5 py-0.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs text-gold-300 font-semibold cursor-pointer">Copy</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 border border-gold-500/35 text-gold-300 flex items-center justify-center shrink-0">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                    </div>
+                                    <div>
+                                        <span class="text-xs uppercase tracking-wider text-gold-300 font-bold block">Opening Hours</span>
+                                        <p class="text-emerald-400 font-semibold mt-0.5">Open Daily · Closes 10:30 PM</p>
+                                        <span class="text-xs text-slate-400">Morning & Evening Batches + Late Doubt Support</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Map Embed -->
+                            <div class="rounded-2xl overflow-hidden border border-gold-500/35 h-52 bg-obsidian-900">
+                                <iframe 
+                                    title="Concept Of Chemistry Location - Azad Colony, Maripur, Muzaffarpur"
+                                    src="https://maps.google.com/maps?q=Azad%20Colony%2C%20Maripur%2C%20Muzaffarpur%2C%20Bihar%20842001&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                                    class="w-full h-full border-0"
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right 7 Cols: Interactive Demo Class & Admission Booking Form -->
+                    <div class="lg:col-span-7 reveal-item">
+                        <div class="glass-panel rounded-3xl p-7 sm:p-10">
+                            <div class="mb-6">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 text-xs font-bold uppercase tracking-wider border border-gold-500/35">
+                                    Instant Slot Reservation
+                                </span>
+                                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ivory mt-2">Register for 3-Day Free Demo Classes</h2>
+                                <p class="text-sm text-slate-400 mt-1">Fill in your details below to generate your demo pass and connect directly with Kr. Devanshu Sir on WhatsApp.</p>
+                            </div>
+
+                            <form id="demo-booking-form" onsubmit="handleDemoBooking(event)" class="space-y-5">
+                                <div class="grid sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="inp-name" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Student Full Name *</label>
+                                        <input type="text" id="inp-name" required placeholder="e.g. Aryan Kumar" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-gold-500/35 focus:border-gold-300 text-ivory placeholder-slate-500 outline-none text-sm transition">
+                                    </div>
+                                    <div>
+                                        <label for="inp-phone" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Mobile / WhatsApp Number *</label>
+                                        <input type="tel" id="inp-phone" required pattern="[0-9+\s-]{10,15}" placeholder="e.g. 98765 43210" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-gold-500/35 focus:border-gold-300 text-ivory placeholder-slate-500 outline-none text-sm transition">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="inp-course" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Target Course / Batch *</label>
+                                        <select id="inp-course" required class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-gold-500/35 focus:border-gold-300 text-ivory outline-none text-sm transition">
+                                            <option value="JEE (Main & Advanced) Mastery Program">JEE (Main & Advanced) Mastery Program</option>
+                                            <option value="NEET-UG Medical Chemistry Excellence">NEET-UG Medical Chemistry Excellence</option>
+                                            <option value="Class 11th & 12th Board + Foundation">Class 11th & 12th Board + Foundation</option>
+                                            <option value="Dropper / Repeater Rank-Booster Batch">Dropper / Repeater Rank-Booster Batch</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="inp-timing" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Preferred Batch Timing</label>
+                                        <select id="inp-timing" class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 border border-gold-500/35 focus:border-gold-300 text-ivory outline-none text-sm transition">
+                                            <option value="Morning Slot (7:00 AM – 11:30 AM)">Morning Slot (7:00 AM – 11:30 AM)</option>
+                                            <option value="Afternoon Slot (11:30 AM – 2:30 PM)">Afternoon Slot (11:30 AM – 2:30 PM)</option>
+                                            <option value="Evening Slot (4:30 PM – 8:45 PM)">Evening Slot (4:30 PM – 8:45 PM)</option>
+                                            <option value="Late Doubt Counseling (Up to 10:30 PM)">Late Doubt Counseling (Up to 10:30 PM)</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="inp-notes" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Current Class / School / Query (Optional)</label>
+                                    <textarea id="inp-notes" rows="2" placeholder="Mention your current class, board (CBSE/BSEB), or any specific query..." class="w-full px-4 py-3 rounded-xl bg-obsidian-950/90 border border-gold-500/35 focus:border-gold-300 text-ivory placeholder-slate-500 outline-none text-sm transition"></textarea>
+                                </div>
+
+                                <div class="pt-2 flex flex-col sm:flex-row gap-3.5">
+                                    <button type="submit" class="gold-btn flex-1 py-4 px-6 rounded-xl font-display font-extrabold text-sm shadow-lg cursor-pointer">
+                                        Confirm Free Demo Seat
+                                    </button>
+                                    <button type="button" onclick="sendBookingToWhatsApp()" class="flex-1 py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-sm shadow-lg transition cursor-pointer flex items-center justify-center gap-2">
+                                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                        <span>Send via WhatsApp</span>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Instant Confirmation Ticket (3D Bloom Reveal) -->
+                            <div id="demo-ticket" class="hidden mt-6 p-6 rounded-2xl bg-obsidian-950 border border-gold-300/65 shadow-2xl">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-10 h-10 rounded-full gold-btn flex items-center justify-center font-extrabold shrink-0">✓</div>
+                                    <div class="space-y-2">
+                                        <span class="text-xs font-bold uppercase tracking-widest text-gold-300">Free Demo Pass Generated</span>
+                                        <h4 class="font-serif text-xl font-bold text-ivory">Seat Reserved at Concept Of Chemistry!</h4>
+                                        <p id="ticket-summary" class="text-sm text-slate-300 leading-relaxed"></p>
+                                        <div class="pt-2 flex flex-wrap gap-3">
+                                            <a id="ticket-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
+                                                Open Pre-Filled WhatsApp Message →
+                                            </a>
+                                            <button type="button" onclick="resetBookingForm()" class="px-4 py-2 rounded-xl border border-gold-500/40 text-gold-300 text-xs font-semibold hover:bg-gold-500/10 cursor-pointer">
+                                                Register Another Student
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Expanding FAQ Accordion -->
+                <div class="glass-panel rounded-3xl p-7 sm:p-10 space-y-5 reveal-item">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-serif text-2xl font-bold text-ivory">Frequently Asked Questions</h3>
+                        <span class="text-xs text-gold-300 font-semibold hidden sm:inline">Click to expand answers</span>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-4 text-sm">
+                        <div class="accordion-item open rounded-2xl bg-obsidian-950/70 border border-gold-500/20 p-5 cursor-pointer" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between gap-3">
+                                <h4 class="font-bold text-gold-300">1. Can I attend demo classes before admission?</h4>
+                                <span class="accordion-icon text-gold-300 font-bold text-lg leading-none">+</span>
+                            </div>
+                            <div class="accordion-body">
+                                <div class="accordion-inner">
+                                    <p class="text-slate-300 leading-relaxed pt-3">Yes! Every student can attend 3 days of free live classes with Kr. Devanshu Sir at our Azad Colony, Maripur center before enrolling.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item rounded-2xl bg-obsidian-950/70 border border-gold-500/20 p-5 cursor-pointer" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between gap-3">
+                                <h4 class="font-bold text-gold-300">2. Are classes taught in English and Hindi mediums?</h4>
+                                <span class="accordion-icon text-gold-300 font-bold text-lg leading-none">+</span>
+                            </div>
+                            <div class="accordion-body">
+                                <div class="accordion-inner">
+                                    <p class="text-slate-300 leading-relaxed pt-3">Yes, explanations are delivered in clear bilingual (English + Hindi) mode with standard English scientific terminology for JEE, NEET, and Boards.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item rounded-2xl bg-obsidian-950/70 border border-gold-500/20 p-5 cursor-pointer" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between gap-3">
+                                <h4 class="font-bold text-gold-300">3. How are daily doubts resolved?</h4>
+                                <span class="accordion-icon text-gold-300 font-bold text-lg leading-none">+</span>
+                            </div>
+                            <div class="accordion-body">
+                                <div class="accordion-inner">
+                                    <p class="text-slate-300 leading-relaxed pt-3">Students can ask doubts right after class or visit our dedicated doubt counter at Maripur, which remains open till 10:30 PM.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item rounded-2xl bg-obsidian-950/70 border border-gold-500/20 p-5 cursor-pointer" onclick="toggleAccordion(this)">
+                            <div class="flex items-center justify-between gap-3">
+                                <h4 class="font-bold text-gold-300">4. Is there a separate batch for Dropper students?</h4>
+                                <span class="accordion-icon text-gold-300 font-bold text-lg leading-none">+</span>
+                            </div>
+                            <div class="accordion-body">
+                                <div class="accordion-inner">
+                                    <p class="text-slate-300 leading-relaxed pt-3">Absolutely. Our dedicated Dropper/Target batch covers the entire Class 11 & 12 syllabus from basic concepts to 99+ percentile JEE/NEET mastery.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- LUXURY FOOTER -->
+    <footer class="relative z-10 bg-obsidian-950 border-t border-gold-500/20 text-slate-400 pt-14 pb-10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-gold-500/15">
+                
+                <!-- Col 1: Crest & Identity -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-11 h-11 shrink-0" viewBox="0 0 100 100" fill="none">
+                            <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="#080D1A" stroke="#D4AF37" stroke-width="3.5"/>
+                            <path d="M43 24H57M46 24V38L33 65C31.5 68 33.7 71.5 37 71.5H63C66.3 71.5 68.5 68 67 65L54 38V24" stroke="#F5D77F" stroke-width="2.5" stroke-linecap="round"/>
+                            <text x="50" y="52" text-anchor="middle" fill="#F8FAFC" font-family="Playfair Display, serif" font-weight="800" font-size="13">CoC</text>
+                        </svg>
+                        <div>
+                            <h3 class="font-serif font-bold text-xl text-ivory">Concept Of Chemistry</h3>
+                            <p class="font-hindi text-xs text-gold-300">रसायन विज्ञान की अवधारणा · By Kr. Devanshu Sir</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                        Premier JEE (Main & Advanced), NEET-UG, and Board Chemistry Institute in Muzaffarpur. Rated 4.9★ on Google across 254+ verified student reviews.
+                    </p>
+                </div>
+
+                <!-- Col 2: Multi-Page Directory -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-gold-300">Institute Pages</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><button onclick="navigateTo('home')" class="hover:text-gold-300 transition cursor-pointer">Home</button></li>
+                        <li><button onclick="navigateTo('about')" class="hover:text-gold-300 transition cursor-pointer">About Kr. Devanshu Sir</button></li>
+                        <li><button onclick="navigateTo('courses')" class="hover:text-gold-300 transition cursor-pointer">Courses & Batches</button></li>
+                        <li><button onclick="navigateTo('results')" class="hover:text-gold-300 transition cursor-pointer">Results & 4.9★ Reviews</button></li>
+                        <li><button onclick="navigateTo('gallery')" class="hover:text-gold-300 transition cursor-pointer">Gallery & Chemistry Lab</button></li>
+                        <li><button onclick="navigateTo('contact')" class="hover:text-gold-300 transition cursor-pointer">Book Free Demo Class</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Direct Contact -->
+                <div class="md:col-span-4 space-y-3 text-sm">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-gold-300">Visit Our Center</h4>
+                    <p class="text-slate-300">Azad Colony, Maripur, Muzaffarpur, Bihar 842001</p>
+                    <p class="text-xs font-mono text-slate-500">Plus Code: 49C7+V2 Muzaffarpur, Bihar</p>
+                    <p class="text-emerald-400 font-medium">Open Daily · Closes 10:30 PM</p>
+                    <div class="pt-1">
+                        <a href="tel:+916205064523" class="inline-flex items-center gap-2 text-base font-bold text-gold-300 hover:text-gold-200 transition">
+                            <span>📞 062050 64523</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+                <p>© 2026 Concept Of Chemistry (रसायन विज्ञान की अवधारणा). All rights reserved.</p>
+                <p>Azad Colony, Maripur, Muzaffarpur · Mentored by Kr. Devanshu Sir</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- COURSE SYLLABUS & BATCH PREVIEW MODAL (3D Scale-and-Blur Bloom)       -->
+    <!-- ===================================================================== -->
+    <div id="syllabus-modal" onclick="closeSyllabusModal()" class="modal-backdrop fixed inset-0 z-50 bg-obsidian-950/90 backdrop-blur-xl flex items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="modal-bloom-card glass-panel rounded-3xl max-w-2xl w-full overflow-hidden border border-gold-400/50 shadow-2xl">
+            <div class="p-6 sm:p-8 border-b border-gold-500/20 flex items-start justify-between gap-4 bg-obsidian-900/80">
+                <div>
+                    <span id="syl-badge" class="px-3 py-1 rounded-lg bg-gold-500/20 text-gold-300 text-xs font-bold uppercase tracking-wider">Program Syllabus</span>
+                    <h3 id="syl-title" class="font-serif text-2xl sm:text-3xl font-bold text-ivory mt-2">Course Title</h3>
+                    <p id="syl-schedule" class="text-xs text-emerald-400 font-medium mt-1">Timings</p>
+                </div>
+                <button onclick="closeSyllabusModal()" aria-label="Close Syllabus Modal" class="w-10 h-10 rounded-full bg-white/5 hover:bg-gold-500 hover:text-obsidian-950 text-gold-300 flex items-center justify-center font-bold transition cursor-pointer shrink-0">
+                    ✕
+                </button>
+            </div>
+            <div class="p-6 sm:p-8 space-y-5 max-h-[65vh] overflow-y-auto">
+                <div class="grid sm:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-gold-500/20">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-300 block mb-2">Physical Chemistry</span>
+                        <ul id="syl-physical" class="text-xs text-slate-300 space-y-1.5 list-disc list-inside"></ul>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-gold-500/20">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-300 block mb-2">Organic Chemistry</span>
+                        <ul id="syl-organic" class="text-xs text-slate-300 space-y-1.5 list-disc list-inside"></ul>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-obsidian-950/80 border border-gold-500/20">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-300 block mb-2">Inorganic Chemistry</span>
+                        <ul id="syl-inorganic" class="text-xs text-slate-300 space-y-1.5 list-disc list-inside"></ul>
+                    </div>
+                </div>
+                <div class="p-4 rounded-2xl bg-emeraldDeep-900/50 border border-emerald-500/25 text-xs text-slate-200 flex items-center justify-between gap-3">
+                    <span>✦ Includes Daily Practice Papers (DPPs), Archive PYQs & Doubt Counter Access till 10:30 PM.</span>
+                </div>
+            </div>
+            <div class="p-5 sm:px-8 bg-obsidian-950/90 border-t border-gold-500/20 flex flex-wrap items-center justify-end gap-3">
+                <button onclick="closeSyllabusModal()" class="px-5 py-2.5 rounded-xl border border-white/15 text-slate-300 hover:text-ivory text-xs font-semibold cursor-pointer">Close</button>
+                <button id="syl-reserve-btn" class="gold-btn px-6 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer">
+                    Reserve 3-Day Free Demo Seat →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE GALLERY LIGHTBOX VIEWER (3D Bloom + Next/Prev Slides)     -->
+    <!-- ===================================================================== -->
+    <div id="lightbox-modal" onclick="closeLightbox()" class="modal-backdrop fixed inset-0 z-50 bg-obsidian-950/92 backdrop-blur-xl flex items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="modal-bloom-card glass-panel rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl border border-gold-400/50">
+            <div class="relative bg-obsidian-900">
+                <img id="lightbox-img" src="" alt="Gallery Preview" class="w-full max-h-[65vh] object-cover transition-opacity duration-300">
+                <button onclick="closeLightbox()" aria-label="Close Preview" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-obsidian-950/85 text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 flex items-center justify-center font-bold transition cursor-pointer">
+                    ✕
+                </button>
+                <!-- Prev / Next Slide Controls -->
+                <button onclick="stepLightbox(-1)" aria-label="Previous Image" class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-obsidian-950/85 border border-gold-500/40 text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 flex items-center justify-center font-bold transition cursor-pointer">
+                    ‹
+                </button>
+                <button onclick="stepLightbox(1)" aria-label="Next Image" class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-obsidian-950/85 border border-gold-500/40 text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 flex items-center justify-center font-bold transition cursor-pointer">
+                    ›
+                </button>
+            </div>
+            <div class="p-6 flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <span id="lightbox-counter" class="text-[11px] uppercase tracking-widest text-gold-300 font-bold">1 / 6</span>
+                    <h3 id="lightbox-title" class="font-serif text-xl font-bold text-ivory mt-0.5"></h3>
+                    <p id="lightbox-desc" class="text-sm text-slate-300 mt-1"></p>
+                </div>
+                <button onclick="closeLightbox(); navigateTo('contact');" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer">
+                    Book Campus Visit →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- FLOATING ROYAL CONCIERGE DRAWER & TRIGGER                             -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-3">
+        <!-- Blooming Royal Concierge Card -->
+        <div id="concierge-card" class="glass-panel rounded-3xl p-5 w-72 sm:w-80 border border-gold-400/50 shadow-2xl">
+            <div class="flex items-center justify-between pb-3 border-b border-gold-500/20">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span class="font-serif font-bold text-sm text-ivory">CoC Royal Concierge</span>
+                </div>
+                <button onclick="toggleConcierge()" aria-label="Close Concierge" class="text-slate-400 hover:text-gold-300 text-sm font-bold cursor-pointer">✕</button>
+            </div>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+                Need batch timings, fee structure, or a free demo class with <strong class="text-gold-300">Kr. Devanshu Sir</strong>? Connect instantly:
+            </p>
+            <div class="mt-4 space-y-2">
+                <a href="https://wa.me/916205064523?text=Hello%20Kr.%20Devanshu%20Sir%2C%20I%20would%20like%20to%20enquire%20about%20Chemistry%20classes%20at%20Concept%20Of%20Chemistry." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                    <span>Chat on WhatsApp</span>
+                </a>
+                <a href="tel:+916205064523" class="w-full py-2.5 px-4 rounded-xl border border-gold-500/40 text-gold-300 hover:bg-gold-500/15 text-xs font-bold flex items-center justify-center gap-2 transition">
+                    <span>Call 062050 64523</span>
+                </a>
+                <button onclick="toggleConcierge(); navigateTo('contact');" class="w-full py-2.5 px-4 rounded-xl gold-btn text-xs font-extrabold text-center cursor-pointer">
+                    Book 3-Day Free Demo
+                </button>
+            </div>
+        </div>
+
+        <!-- Floating Concierge Trigger Button -->
+        <button onclick="toggleConcierge()" aria-label="Open Royal Concierge" class="gold-btn px-4 py-3.5 rounded-full shadow-2xl flex items-center gap-2.5 font-display font-extrabold text-xs sm:text-sm cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+            <span>Quick Enquiry</span>
+        </button>
+    </div>
+
+    <!-- CUSTOM TOAST NOTIFICATION (Never uses alert()) -->
+    <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl bg-obsidian-900 border border-gold-400/55 text-ivory text-xs sm:text-sm font-semibold shadow-2xl flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-gold-400"></span>
+        <span id="toast-text">Notification</span>
+    </div>
+
+    <!-- APPLICATION JAVASCRIPT (Preloader, Curtain Transitions, Modals, Lightbox, Counters & Router) -->
+    <script>
+        const validPages = ['home', 'about', 'courses', 'results', 'gallery', 'contact'];
+        const pageLabels = {
+            home: 'Home · Concept Of Chemistry',
+            about: 'About & Faculty · Kr. Devanshu Sir',
+            courses: 'Courses & Batches · 2026–27',
+            results: 'Results & 4.9★ Google Reviews',
+            gallery: 'Gallery & Chemistry Lab',
+            contact: 'Contact & Free Demo Booking'
+        };
+
+        // Syllabus Data for 3D Bloom Modal
+        const syllabusCatalog = {
+            jee: {
+                badge: 'Engineering · IIT-JEE (Main & Advanced)',
+                title: 'JEE (Main & Advanced) Mastery Program',
+                schedule: 'Morning: 7:00 AM – 9:00 AM | Evening: 4:30 PM – 6:30 PM (Doubts till 10:30 PM)',
+                physical: ['Atomic Structure & Mole Concept', 'Chemical & Ionic Equilibrium', 'Thermodynamics & Thermochemistry', 'Electrochemistry & Chemical Kinetics', 'Solutions & Solid State'],
+                organic: ['GOC & Electronic Effects', 'Stereochemistry & Isomerism', 'Hydrocarbons & Alkyl Halides', 'Carbonyls, Carboxylic Acids & Amines', 'Biomolecules & Practical Organic'],
+                inorganic: ['Periodic Properties & Bonding', 'Coordination Compounds (CFT/VBT)', 'p, d & f-Block Elements', 'Qualitative Salt Analysis', 'Metallurgy & NCERT Archive']
+            },
+            neet: {
+                badge: 'Medical · NEET-UG (170+ Score Target)',
+                title: 'NEET-UG Medical Chemistry Excellence',
+                schedule: 'Morning: 9:15 AM – 11:15 AM | Evening: 6:45 PM – 8:45 PM (Doubts till 10:30 PM)',
+                physical: ['Stoichiometry & Redox Reactions', 'Thermodynamics & Equilibrium', 'Electrochemistry & Conductance', 'Chemical Kinetics & Solutions', 'NCERT Numericals & Assertion-Reason'],
+                organic: ['IUPAC & Structural/Stereo Isomerism', 'Reaction Intermediates & GOC', 'Named Reactions & Reagent Maps', 'Alcohols, Phenols, Ethers & Aldehydes', 'Biomolecules & Everyday Chemistry'],
+                inorganic: ['Chemical Bonding & Hybridization', 'Coordination Compounds', 'Line-by-Line NCERT Block Chemistry', 'Salt Analysis & Principles', 'High-Yield NCERT Exemplar Drills']
+            },
+            boards: {
+                badge: 'CBSE & Bihar Board (BSEB) · Class 11th & 12th',
+                title: 'Class 11th & 12th Board + Foundation',
+                schedule: 'Separate Morning & Afternoon Batches (English & Hindi Medium Support)',
+                physical: ['Solutions & Colligative Properties', 'Electrochemistry & Nernst Equation', 'Chemical Kinetics & Rate Laws', 'Thermodynamics & States of Matter', 'Board Numericals & Derivations'],
+                organic: ['Haloalkanes & Haloarenes', 'Alcohols, Phenols & Ethers', 'Aldehydes, Ketones & Acids', 'Amines & Diazonium Salts', 'Roadmaps, Conversions & Named Reactions'],
+                inorganic: ['d and f-Block Elements', 'Coordination Compounds & IUPAC', 'Chemical Bonding Fundamentals', 'NCERT Back-Exercise Solutions', 'Pre-Board Subjective Mock Papers']
+            },
+            dropper: {
+                badge: '12th Pass · 1-Year Intensive Target Batch',
+                title: 'Dropper / Repeater Rank-Booster Batch',
+                schedule: 'Daily Core Lecture: 11:30 AM – 2:00 PM | Dedicated Doubt Counter till 10:30 PM',
+                physical: ['Fast-Track Concept + PYQ Integration', 'Equilibrium, Thermo & Electrochemistry', 'Kinetics, Solutions & Atomic Structure', 'Speed-Calculation Shortcuts', 'Weekly NTA-Pattern Full Tests'],
+                organic: ['Zero-to-Advanced GOC & Mechanisms', 'Multi-Step Synthesis & Reagents', 'Stereochemistry & Aromaticity', 'Complete Class 11 & 12 Organic Drills', 'Error-Log Revision Marathons'],
+                inorganic: ['Chemical Bonding & Coordination Mastery', 'Complete Block Chemistry & Salt Analysis', 'NCERT Word-for-Word Highlighting', '35-Year JEE/NEET Archive Solving', '1-on-1 Mentor Progress Reviews']
+            }
+        };
+
+        // Gallery Items Data for Lightbox Viewer
+        const galleryItems = [
+            {
+                img: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=85',
+                thumb: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80',
+                tag: 'Lab & Practicals',
+                title: 'Practical Reagent & Salt Analysis',
+                desc: 'Visualizing chemical reactions, titration endpoints, and qualitative salt analysis for JEE & NEET clarity.'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?auto=format&fit=crop&w=1200&q=85',
+                thumb: 'https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?auto=format&fit=crop&w=800&q=80',
+                tag: 'Stereochemistry',
+                title: '3D Molecular & Stereochemistry Models',
+                desc: 'Visualizing chirality, R/S configuration, and coordination geometries effortlessly.'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=85',
+                thumb: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80',
+                tag: 'Classrooms',
+                title: 'Azad Colony Smart Classrooms',
+                desc: 'Comfortable seating, crystal-clear board visibility, and disciplined study atmosphere at Maripur.'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&q=85',
+                thumb: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80',
+                tag: 'Study Material',
+                title: 'Curated DPPs & NCERT Decoders',
+                desc: 'Graded problem sheets designed by Kr. Devanshu Sir for progressive mastery.'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=85',
+                thumb: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80',
+                tag: 'Test Series',
+                title: 'Weekly JEE / NEET Mock Assessments',
+                desc: 'Building speed, accuracy, and confidence under real exam conditions.'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85',
+                thumb: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80',
+                tag: 'Mentorship',
+                title: 'Evening Doubt Counter (Till 10:30 PM)',
+                desc: 'Approachable faculty support ensuring zero backlog for every learner.'
+            }
+        ];
+
+        let currentLightboxIndex = 0;
+        let isTransitioning = false;
+
+        // 1. Cinematic Brand Preloader Dismiss
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('brand-preloader');
+            setTimeout(() => {
+                preloader.classList.add('curtain-open');
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                    triggerScrollReveals();
+                    animateCounters();
+                }, 850);
+            }, 950);
+        });
+
+        // 2. Luxury Page Transition Curtain & Router
+        function navigateTo(pageId, updateHash = true, skipCurtain = false) {
+            if (!validPages.includes(pageId)) pageId = 'home';
+            const currentActive = document.querySelector('.page-view.active');
+            if (currentActive && currentActive.id === `page-${pageId}` && !skipCurtain) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                closeMobileDrawer();
+                return;
+            }
+
+            if (skipCurtain) {
+                applyPageSwitch(pageId, updateHash);
+                return;
+            }
+
+            if (isTransitioning) return;
+            isTransitioning = true;
+
+            const curtain = document.getElementById('page-transition-curtain');
+            const label = document.getElementById('curtain-page-label');
+            label.textContent = pageLabels[pageId] || 'Concept Of Chemistry';
+
+            curtain.classList.remove('veil-exit');
+            curtain.classList.add('veil-enter');
+
+            setTimeout(() => {
+                applyPageSwitch(pageId, updateHash);
+                curtain.classList.remove('veil-enter');
+                curtain.classList.add('veil-exit');
+
+                setTimeout(() => {
+                    curtain.classList.remove('veil-exit');
+                    isTransitioning = false;
+                }, 380);
+            }, 360);
+        }
+
+        function applyPageSwitch(pageId, updateHash) {
+            document.querySelectorAll('.page-view').forEach(section => {
+                section.classList.remove('active');
+            });
+            const targetSection = document.getElementById(`page-${pageId}`);
+            if (targetSection) {
+                targetSection.classList.add('active');
+            }
+
+            // Update desktop nav active states
+            document.querySelectorAll('.nav-link').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.nav === pageId);
+            });
+
+            // Update mobile drawer active states
+            document.querySelectorAll('.mobile-nav-item').forEach(btn => {
+                if (btn.dataset.nav === pageId) {
+                    btn.classList.add('text-gold-300', 'bg-gold-500/10');
+                    btn.classList.remove('text-slate-200');
+                } else {
+                    btn.classList.remove('text-gold-300', 'bg-gold-500/10');
+                    btn.classList.add('text-slate-200');
+                }
+            });
+
+            closeMobileDrawer();
+
+            if (updateHash && window.location.hash !== `#${pageId}`) {
+                history.pushState(null, '', `#${pageId}`);
+            }
+
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            triggerScrollReveals();
+        }
+
+        window.addEventListener('hashchange', () => {
+            const hashPage = window.location.hash.replace('#', '');
+            if (validPages.includes(hashPage)) {
+                navigateTo(hashPage, false);
+            }
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderGalleryGrid();
+            const initialHash = window.location.hash.replace('#', '');
+            if (validPages.includes(initialHash)) {
+                navigateTo(initialHash, false, true);
+            }
+        });
+
+        // 3. IntersectionObserver Staggered Scroll Reveals
+        function triggerScrollReveals() {
+            const activePage = document.querySelector('.page-view.active');
+            if (!activePage) return;
+            const items = activePage.querySelectorAll('.reveal-item');
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            items.forEach(item => {
+                item.classList.remove('is-visible');
+                observer.observe(item);
+            });
+        }
+
+        // 4. Animated Stat Number Counters
+        function animateCounters() {
+            document.querySelectorAll('.stat-counter').forEach(counter => {
+                const target = parseFloat(counter.dataset.target);
+                const decimals = parseInt(counter.dataset.decimals || '0', 10);
+                const duration = 1400;
+                const startTime = performance.now();
+
+                function updateCount(now) {
+                    const progress = Math.min((now - startTime) / duration, 1);
+                    const easeOut = 1 - Math.pow(1 - progress, 3);
+                    const current = target * easeOut;
+                    counter.textContent = current.toFixed(decimals);
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCount);
+                    } else {
+                        counter.textContent = target.toFixed(decimals);
+                    }
+                }
+                requestAnimationFrame(updateCount);
+            });
+        }
+
+        // 5. Mobile Drawer Controls
+        const drawerBtn = document.getElementById('mobile-drawer-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const drawerOpenIcon = document.getElementById('drawer-icon-open');
+        const drawerCloseIcon = document.getElementById('drawer-icon-close');
+
+        function closeMobileDrawer() {
+            mobileDrawer.classList.add('hidden');
+            drawerOpenIcon.classList.remove('hidden');
+            drawerCloseIcon.classList.add('hidden');
+        }
+
+        drawerBtn.addEventListener('click', () => {
+            const isHidden = mobileDrawer.classList.contains('hidden');
+            if (isHidden) {
+                mobileDrawer.classList.remove('hidden');
+                drawerOpenIcon.classList.add('hidden');
+                drawerCloseIcon.classList.remove('hidden');
+            } else {
+                closeMobileDrawer();
+            }
+        });
+
+        // 6. Smooth Accordion Toggle
+        function toggleAccordion(element) {
+            element.classList.toggle('open');
+        }
+
+        // 7. Course Syllabus 3D Bloom Modal
+        function openSyllabusModal(courseKey) {
+            const data = syllabusCatalog[courseKey];
+            if (!data) return;
+
+            document.getElementById('syl-badge').textContent = data.badge;
+            document.getElementById('syl-title').textContent = data.title;
+            document.getElementById('syl-schedule').textContent = data.schedule;
+
+            const fillList = (id, items) => {
+                const ul = document.getElementById(id);
+                ul.innerHTML = items.map(item => `<li>${item}</li>`).join('');
+            };
+            fillList('syl-physical', data.physical);
+            fillList('syl-organic', data.organic);
+            fillList('syl-inorganic', data.inorganic);
+
+            document.getElementById('syl-reserve-btn').onclick = () => {
+                closeSyllabusModal();
+                enrollInCourse(data.title);
+            };
+
+            document.getElementById('syllabus-modal').classList.add('open');
+        }
+
+        function closeSyllabusModal() {
+            document.getElementById('syllabus-modal').classList.remove('open');
+        }
+
+        // 8. Courses & Batches Interactive Filter
+        function filterBatches(category) {
+            document.querySelectorAll('.batch-tab').forEach(tab => {
+                if (tab.dataset.batchFilter === category) {
+                    tab.classList.add('gold-btn', 'shadow-md');
+                    tab.classList.remove('glass-panel', 'text-slate-200');
+                } else {
+                    tab.classList.remove('gold-btn', 'shadow-md');
+                    tab.classList.add('glass-panel', 'text-slate-200');
+                }
+            });
+
+            document.querySelectorAll('.batch-card').forEach(card => {
+                if (category === 'all' || card.dataset.batchCat === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 9. Pre-fill Course & Navigate to Contact / Demo Page
+        function enrollInCourse(courseTitle) {
+            navigateTo('contact');
+            const selectEl = document.getElementById('inp-course');
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value === courseTitle) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+            setTimeout(() => {
+                document.getElementById('inp-name').focus();
+            }, 650);
+        }
+
+        // 10. Demo Booking Form & WhatsApp Integration
+        function generateWhatsAppLink() {
+            const name = document.getElementById('inp-name').value.trim() || 'Student';
+            const phone = document.getElementById('inp-phone').value.trim() || 'Not provided';
+            const course = document.getElementById('inp-course').value;
+            const timing = document.getElementById('inp-timing').value;
+            const notes = document.getElementById('inp-notes').value.trim();
+
+            let msg = `Hello Kr. Devanshu Sir,\nI would like to book a *3-Day Free Demo Class* at *Concept Of Chemistry (CoC)*.\n\n`;
+            msg += `• *Student Name:* ${name}\n`;
+            msg += `• *Mobile:* ${phone}\n`;
+            msg += `• *Course:* ${course}\n`;
+            msg += `• *Preferred Timing:* ${timing}\n`;
+            if (notes) {
+                msg += `• *Note:* ${notes}\n`;
+            }
+
+            return `https://wa.me/916205064523?text=${encodeURIComponent(msg)}`;
+        }
+
+        function handleDemoBooking(event) {
+            event.preventDefault();
+            const name = document.getElementById('inp-name').value.trim();
+            const course = document.getElementById('inp-course').value;
+            const timing = document.getElementById('inp-timing').value;
+
+            const ticket = document.getElementById('demo-ticket');
+            const summary = document.getElementById('ticket-summary');
+            const waBtn = document.getElementById('ticket-wa-btn');
+
+            summary.textContent = `Welcome, ${name}! Your Free Demo Pass for ${course} (${timing}) at Azad Colony, Maripur is ready. Click below to confirm instantly via WhatsApp.`;
+            waBtn.href = generateWhatsAppLink();
+
+            ticket.classList.remove('hidden');
+            showToast('Free Demo Seat Reserved Successfully!');
+        }
+
+        function sendBookingToWhatsApp() {
+            const nameEl = document.getElementById('inp-name');
+            const phoneEl = document.getElementById('inp-phone');
+
+            if (!nameEl.value.trim()) {
+                nameEl.focus();
+                showToast('Please enter the student full name.');
+                return;
+            }
+            if (!phoneEl.value.trim()) {
+                phoneEl.focus();
+                showToast('Please enter a valid mobile number.');
+                return;
+            }
+
+            window.open(generateWhatsAppLink(), '_blank', 'noopener,noreferrer');
+        }
+
+        function resetBookingForm() {
+            document.getElementById('demo-booking-form').reset();
+            document.getElementById('demo-ticket').classList.add('hidden');
+        }
+
+        // 11. Gallery Grid & Interactive Lightbox Viewer
+        function renderGalleryGrid() {
+            const grid = document.getElementById('gallery-grid');
+            if (!grid) return;
+            grid.innerHTML = galleryItems.map((item, idx) => `
+                <div onclick="openLightbox(${idx})" class="glass-panel glass-panel-hover rounded-3xl overflow-hidden cursor-pointer group reveal-item" style="transition-delay: ${idx * 70}ms;">
+                    <div class="h-60 overflow-hidden relative">
+                        <img src="${item.thumb}" alt="${item.title}" onerror="this.onerror=null;this.src='https://placehold.co/800x600/0B1120/D4AF37?text=Concept+Of+Chemistry';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian-950/85 text-gold-300 text-xs font-bold border border-gold-500/35">${item.tag}</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-ivory group-hover:text-gold-300 transition">${item.title}</h3>
+                        <p class="text-xs text-slate-400 mt-1">${item.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            document.getElementById('lightbox-modal').classList.add('open');
+        }
+
+        function stepLightbox(delta) {
+            currentLightboxIndex = (currentLightboxIndex + delta + galleryItems.length) % galleryItems.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const item = galleryItems[currentLightboxIndex];
+            document.getElementById('lightbox-img').src = item.img;
+            document.getElementById('lightbox-counter').textContent = `${currentLightboxIndex + 1} / ${galleryItems.length} · ${item.tag}`;
+            document.getElementById('lightbox-title').textContent = item.title;
+            document.getElementById('lightbox-desc').textContent = item.desc;
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.remove('open');
+        }
+
+        // Keyboard Escape & Arrow navigation for Modals & Lightbox
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeLightbox();
+                closeSyllabusModal();
+                document.getElementById('concierge-card').classList.remove('open');
+            } else if (document.getElementById('lightbox-modal').classList.contains('open')) {
+                if (e.key === 'ArrowRight') stepLightbox(1);
+                if (e.key === 'ArrowLeft') stepLightbox(-1);
+            }
+        });
+
+        // 12. Floating Royal Concierge Toggle
+        function toggleConcierge() {
+            document.getElementById('concierge-card').classList.toggle('open');
+        }
+
+        // 13. Copy Phone Number Helper (execCommand fallback)
+        function copyPhoneNumber() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '062050 64523';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Copied 062050 64523 to clipboard!');
+            } catch (err) {
+                showToast('Call: 062050 64523');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // 14. Toast Helper
+        let toastTimer;
+        function showToast(message) {
+            const banner = document.getElementById('toast-banner');
+            const text = document.getElementById('toast-text');
+            text.textContent = message;
+            banner.classList.remove('hidden');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                banner.classList.add('hidden');
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
